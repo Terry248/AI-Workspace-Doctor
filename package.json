@@ -1,0 +1,29 @@
+{
+  "name": "ai-workspace-doctor",
+  "version": "0.1.0",
+  "description": "Read-only Mac AI coding workspace scanner for iCloud risk, generated folders, and cache sprawl.",
+  "type": "module",
+  "bin": {
+    "ai-workspace-doctor": "./bin/ai-workspace-doctor.js"
+  },
+  "scripts": {
+    "scan": "node ./bin/ai-workspace-doctor.js",
+    "scan:here": "node ./bin/ai-workspace-doctor.js --path . --max-depth 5",
+    "test": "node --test"
+  },
+  "keywords": [
+    "macos",
+    "cursor",
+    "claude-code",
+    "codex",
+    "vscode",
+    "icloud",
+    "workspace",
+    "cleanup",
+    "scanner"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  }
+}

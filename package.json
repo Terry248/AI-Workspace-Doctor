@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "Read-only Mac AI coding workspace scanner for iCloud risk, generated folders, and cache sprawl.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Terry248/AI-Workspace-Doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Terry248/AI-Workspace-Doctor/issues"
+  },
+  "homepage": "https://github.com/Terry248/AI-Workspace-Doctor#readme",
   "bin": {
     "ai-workspace-doctor": "./bin/ai-workspace-doctor.js"
   },

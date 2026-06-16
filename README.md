@@ -59,6 +59,14 @@ npm install -g github:Terry248/AI-Workspace-Doctor
 ai-workspace-doctor --path ~/Documents/workspace
 ```
 
+Install with Homebrew:
+
+```bash
+brew tap Terry248/tap
+brew install ai-workspace-doctor
+ai-workspace-doctor --path ~/Documents/workspace
+```
+
 Run directly without installing:
 
 ```bash
@@ -75,7 +83,8 @@ ai-workspace-doctor
 and later:
 
 ```bash
-brew install your-tap/ai-workspace-doctor
+brew tap Terry248/tap
+brew install ai-workspace-doctor
 ```
 
 ## Usage

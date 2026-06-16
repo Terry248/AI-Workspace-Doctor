@@ -45,6 +45,10 @@ It only reads directory names, file sizes, and basic filesystem metadata needed 
 
 ## Install
 
+Website:
+
+https://terry248.github.io/AI-Workspace-Doctor/
+
 For local development:
 
 ```bash

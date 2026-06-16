@@ -52,6 +52,13 @@ npm install
 npm run scan:here
 ```
 
+Install directly from GitHub:
+
+```bash
+npm install -g github:Terry248/AI-Workspace-Doctor
+ai-workspace-doctor --path ~/Documents/workspace
+```
+
 Run directly without installing:
 
 ```bash
